@@ -1,0 +1,57 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Availability Tracker</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <div class="tag">TEAM MANAGEMENT</div>
+            <h1>Team Availability Tracker</h1>
+            <p>Manage your team's availability in one place.</p>
+        </header>
+
+        <section class="summary">
+            <div class="summary-card">
+                <span>Total Members</span>
+                <strong id="total">0</strong>
+            </div>
+            <div class="summary-card available-card">
+                <span>Available</span>
+                <strong id="available">0</strong>
+            </div>
+            <div class="summary-card busy-card">
+                <span>Busy</span>
+                <strong id="busy">0</strong>
+            </div>
+        </section>
+
+        <section class="team-panel">
+            <div class="panel-heading">
+                <div>
+                    <h2>Team Members</h2>
+                    <p>Use the toggle to update availability.</p>
+                </div>
+                <span class="live">● LIVE STATUS</span>
+            </div>
+
+            <div class="table-head">
+                <span>MEMBER</span>
+                <span>STATUS</span>
+                <span>AVAILABILITY</span>
+            </div>
+
+            <div id="userList">
+                <p class="message">Loading team members...</p>
+            </div>
+            <p id="message" class="message" role="status"></p>
+        </section>
+
+        <footer>Powered by Python Flask and SQLite</footer>
+    </main>
+    <script src="/static/script.js"></script>
+</body>
+</html>
